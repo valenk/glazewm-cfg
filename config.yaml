@@ -143,6 +143,13 @@ workspaces:
     bind_to_monitor: 0
   - name: '10'
     bind_to_monitor: 0
+  # Third display (monitor 2): Alt+A/S/D.
+  - name: '11'
+    bind_to_monitor: 2
+  - name: '12'
+    bind_to_monitor: 2
+  - name: '13'
+    bind_to_monitor: 2
 
 window_rules:
   - commands: ['ignore']
@@ -304,6 +311,12 @@ keybindings:
     bindings: ['alt+4']
   - commands: ['focus --workspace 10']
     bindings: ['alt+5']
+  - commands: ['focus --workspace 11']
+    bindings: ['alt+a']
+  - commands: ['focus --workspace 12']
+    bindings: ['alt+s']
+  - commands: ['focus --workspace 13']
+    bindings: ['alt+d']
 
 
   # Move the focused window's parent workspace to a monitor in a given
@@ -338,6 +351,12 @@ keybindings:
     bindings: ['lwin+shift+9']
   - commands: ['move --workspace 10']
     bindings: ['lwin+shift+10']
+  - commands: ['move --workspace 11']
+    bindings: ['ctrl+alt+a']
+  - commands: ['move --workspace 12']
+    bindings: ['ctrl+alt+s']
+  - commands: ['move --workspace 13']
+    bindings: ['ctrl+alt+d']
 
   # Move window to monitorQE
   - commands: ['move --direction left']
