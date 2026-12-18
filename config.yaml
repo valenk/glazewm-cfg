@@ -352,11 +352,11 @@ keybindings:
   - commands: ['move --workspace 10']
     bindings: ['lwin+shift+10']
   - commands: ['move --workspace 11']
-    bindings: ['ctrl+alt+a']
+    bindings: ['alt+shift+a']
   - commands: ['move --workspace 12']
-    bindings: ['ctrl+alt+s']
+    bindings: ['alt+shift+s']
   - commands: ['move --workspace 13']
-    bindings: ['ctrl+alt+d']
+    bindings: ['alt+shift+d']
 
   # Move window to monitorQE
   - commands: ['move --direction left']
